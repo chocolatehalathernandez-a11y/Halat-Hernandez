@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="navy">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halat Hernández · Tarjeta de Autor</title>
+  <meta name="description" content="Bombones de autora hechos a mano en Bogotá. Toca mi tarjeta, sígueme en Instagram y descubre la maison.">
+  <meta name="theme-color" content="#0A1628">
+  <link rel="canonical" href="https://halathernandez.com/NFC_presentacion.html">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+  <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+
+  <meta property="og:title" content="Halat Hernández · Chocolatería de Autora">
+  <meta property="og:description" content="Pequeñas joyas de chocolate hechas a mano. Sígueme en Instagram y descubre la maison.">
+  <meta property="og:image" content="https://halathernandez.com/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://halathernandez.com/NFC_presentacion.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Halat Hernández">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --navy-950:#050A14;
+    --navy-900:#0A1628;
+    --navy-800:#0F2038;
+    --navy-700:#142A47;
+    --gold-200:#F5E6C8;
+    --gold-300:#E8D5A3;
+    --gold-400:#D4B876;
+    --gold-500:#C9A961;
+    --gold-600:#A8894A;
+    --gold-700:#8A6F3A;
+    --cream-100:#FBF6EA;
+    --cream-200:#F5EFE0;
+    --wa-green:#25D366;
+    --wa-green-dark:#128C7E;
+    --ig-purple:#833AB4;
+    --ig-pink:#E1306C;
+    --ig-red:#FD1D1D;
+    --ig-orange:#FCB045;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --display:'Cinzel', Georgia, serif;
+    --sans:'Inter','Helvetica Neue',Arial,sans-serif;
+    --transition:.4s cubic-bezier(.25,.1,.25,1);
+  }
+
+  [data-theme="cacao"]{
+    --navy-950:#0F0805;
+    --navy-900:#1A0E07;
+    --navy-800:#2A1810;
+    --navy-700:#3D2317;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%;overflow-x:hidden}
+
+  body{
+    font-family:var(--sans);
+    color:var(--cream-200);
+    background:var(--navy-950);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+    min-height:100dvh;
+    display:grid;
+    place-items:center;
+    padding:24px 16px;
+    position:relative;
+    transition:background var(--transition);
+  }
+
+  /* Halos dorados de fondo */
+  body::before,body::after{
+    content:'';
+    position:fixed;
+    border-radius:50%;
+    filter:blur(100px);
+    pointer-events:none;
+    z-index:0;
+    animation:orb 18s ease-in-out infinite;
+  }
+  body::before{
+    width:520px;height:520px;
+    background:radial-gradient(circle,rgba(201,169,97,.28),transparent 65%);
+    top:-140px;right:-140px;
+  }
+  body::after{
+    width:460px;height:460px;
+    background:radial-gradient(circle,rgba(131,58,180,.16),transparent 65%);
+    bottom:-160px;left:-140px;
+    animation-delay:-9s;
+  }
+  @keyframes orb{
+    0%,100%{transform:translate(0,0) scale(1)}
+    50%{transform:translate(24px,-24px) scale(1.1)}
+  }
+
+  ::selection{background:rgba(201,169,97,.35);color:var(--cream-100)}
+
+  /* ─────────────── TARJETA ─────────────── */
+  .card{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:440px;
+    padding:42px 26px 28px;
+    border-radius:22px;
+    background:linear-gradient(180deg, rgba(15,32,56,.88), rgba(5,10,20,.94));
+    border:1px solid rgba(201,169,97,.35);
+    backdrop-filter:blur(22px) saturate(140%);
+    -webkit-backdrop-filter:blur(22px) saturate(140%);
+    box-shadow:
+      0 40px 90px rgba(0,0,0,.55),
+      0 0 0 1px rgba(201,169,97,.06),
+      inset 0 1px 0 rgba(255,255,255,.05);
+    text-align:center;
+    animation:rise 1s cubic-bezier(.2,.8,.2,1) both;
+    transition:background var(--transition), border-color var(--transition);
+  }
+  [data-theme="cacao"] .card{
+    background:linear-gradient(180deg, rgba(61,35,23,.9), rgba(15,8,5,.96));
+    border-color:rgba(212,184,118,.4);
+  }
+  .card::before{
+    content:'';
+    position:absolute;
+    inset:14px;
+    border:1px solid rgba(201,169,97,.18);
+    border-radius:14px;
+    pointer-events:none;
+  }
+
+  @keyframes rise{
+    from{opacity:0;transform:translateY(28px) scale(.97)}
+    to{opacity:1;transform:none}
+  }
+
+  /* Toggle tema */
+  .theme-toggle{
+    position:absolute;
+    top:20px;right:20px;
+    width:34px;height:34px;
+    border-radius:50%;
+    background:rgba(201,169,97,.08);
+    border:1px solid rgba(201,169,97,.3);
+    color:var(--gold-400);
+    display:grid;place-items:center;
+    cursor:pointer;
+    transition:all var(--transition);
+    z-index:5;
+  }
+  .theme-toggle:hover{
+    background:rgba(201,169,97,.16);
+    border-color:var(--gold-500);
+    transform:rotate(20deg);
+  }
+  .theme-toggle svg{width:16px;height:16px}
+
+  /* Pulso NFC */
+  .nfc-badge{
+    position:absolute;
+    top:-22px;left:50%;
+    transform:translateX(-50%);
+    width:44px;height:44px;
+    border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, var(--cream-100), var(--gold-400) 55%, var(--gold-600));
+    display:grid;place-items:center;
+    box-shadow:0 0 0 0 rgba(201,169,97,.6), 0 12px 30px rgba(201,169,97,.4);
+    animation:nfcPulse 2.2s ease-in-out infinite;
+    z-index:4;
+  }
+  .nfc-badge svg{width:20px;height:20px;color:var(--navy-900)}
+  @keyframes nfcPulse{
+    0%{box-shadow:0 0 0 0 rgba(201,169,97,.55), 0 12px 30px rgba(201,169,97,.4)}
+    70%{box-shadow:0 0 0 26px rgba(201,169,97,0), 0 12px 30px rgba(201,169,97,.2)}
+    100%{box-shadow:0 0 0 0 rgba(201,169,97,0), 0 12px 30px rgba(201,169,97,.4)}
+  }
+
+  /* Logo swap */
+  .logo-swap{
+    position:relative;
+    width:100%;
+    max-width:180px;
+    margin:12px auto 16px;
+    height:84px;
+  }
+  .logo-swap img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    transition:opacity .6s ease;
+    filter:drop-shadow(0 6px 18px rgba(201,169,97,.2));
+  }
+  .logo-swap .logo-a{opacity:1}
+  .logo-swap .logo-b{opacity:0}
+  [data-theme="cacao"] .logo-swap .logo-a{opacity:0}
+  [data-theme="cacao"] .logo-swap .logo-b{opacity:1}
+
+  .eyebrow{
+    font-size:.6rem;
+    color:var(--gold-500);
+    letter-spacing:.42em;
+    text-transform:uppercase;
+    font-weight:500;
+    margin-bottom:10px;
+  }
+
+  .name{
+    font-family:var(--display);
+    font-size:1.5rem;
+    font-weight:500;
+    letter-spacing:.14em;
+    color:var(--cream-100);
+    margin-bottom:4px;
+  }
+
+  .role{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:1.02rem;
+    color:var(--gold-400);
+    font-weight:400;
+    margin-bottom:16px;
+  }
+
+  .tagline{
+    font-family:var(--serif);
+    font-size:.98rem;
+    font-style:italic;
+    color:rgba(245,239,224,.5);
+    max-width:290px;
+    margin:0 auto 22px;
+    line-height:1.5;
+    font-weight:300;
+  }
+
+  /* ─────────────── SIGUE + DESCUBRE ─────────────── */
+  .follow-section{
+    margin-bottom:18px;
+  }
+
+  .follow-label{
+    font-size:.58rem;
+    color:var(--gold-500);
+    letter-spacing:.4em;
+    text-transform:uppercase;
+    font-weight:500;
+    margin-bottom:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+  }
+  .follow-label::before,
+  .follow-label::after{
+    content:'';
+    flex:1;
+    height:1px;
+    background:linear-gradient(90deg, transparent, rgba(201,169,97,.35));
+    max-width:60px;
+  }
+  .follow-label::after{
+    background:linear-gradient(90deg, rgba(201,169,97,.35), transparent);
+  }
+
+  .follow-card{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    width:100%;
+    padding:18px 20px;
+    border-radius:16px;
+    text-decoration:none;
+    text-align:left;
+    margin-bottom:10px;
+    position:relative;
+    overflow:hidden;
+    transition:transform .35s cubic-bezier(.25,.1,.25,1), box-shadow .35s ease;
+    border:1px solid transparent;
+  }
+  .follow-card:last-child{margin-bottom:0}
+
+  .follow-card::after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(120deg, transparent 30%, rgba(255,255,255,.3) 50%, transparent 70%);
+    background-size:200% 100%;
+    background-position:-100% 0;
+    transition:background-position .9s ease;
+    pointer-events:none;
+  }
+  .follow-card:hover::after{background-position:200% 0}
+  .follow-card:hover{transform:translateY(-2px)}
+
+  /* INSTAGRAM */
+  .follow-ig{
+    background:linear-gradient(135deg,
+      var(--ig-purple) 0%,
+      var(--ig-pink) 45%,
+      var(--ig-red) 75%,
+      var(--ig-orange) 100%);
+    border-color:rgba(255,255,255,.2);
+    box-shadow:
+      0 14px 34px rgba(225,48,108,.4),
+      0 4px 12px rgba(131,58,180,.3),
+      inset 0 1px 0 rgba(255,255,255,.2);
+    color:#fff;
+  }
+  .follow-ig:hover{
+    box-shadow:
+      0 20px 46px rgba(225,48,108,.55),
+      0 6px 16px rgba(131,58,180,.4),
+      inset 0 1px 0 rgba(255,255,255,.25);
+  }
+
+  /* WEB */
+  .follow-web{
+    background:linear-gradient(135deg, var(--gold-300) 0%, var(--gold-500) 55%, var(--gold-700) 100%);
+    border-color:var(--gold-500);
+    box-shadow:
+      0 14px 34px rgba(201,169,97,.42),
+      inset 0 1px 0 rgba(255,255,255,.35);
+    color:var(--navy-900);
+  }
+  .follow-web:hover{
+    box-shadow:
+      0 20px 46px rgba(201,169,97,.6),
+      inset 0 1px 0 rgba(255,255,255,.4);
+  }
+
+  .fc-icon{
+    flex-shrink:0;
+    width:46px;height:46px;
+    border-radius:12px;
+    display:grid;place-items:center;
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.28);
+    backdrop-filter:blur(4px);
+  }
+  .follow-web .fc-icon{
+    background:rgba(10,22,40,.15);
+    border-color:rgba(10,22,40,.2);
+  }
+  .fc-icon svg{width:24px;height:24px}
+
+  .fc-text{flex:1;min-width:0}
+
+  .fc-main{
+    font-family:var(--display);
+    font-size:1.02rem;
+    font-weight:600;
+    letter-spacing:.05em;
+    margin-bottom:2px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .follow-ig .fc-main{color:#fff}
+  .follow-web .fc-main{color:var(--navy-900)}
+
+  .fc-sub{
+    font-size:.68rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:500;
+    opacity:.85;
+  }
+  .follow-ig .fc-sub{color:rgba(255,255,255,.85)}
+  .follow-web .fc-sub{color:rgba(10,22,40,.7)}
+
+  .fc-arrow{
+    flex-shrink:0;
+    font-size:1.25rem;
+    transition:transform .35s ease;
+    opacity:.8;
+  }
+  .follow-card:hover .fc-arrow{transform:translateX(4px);opacity:1}
+
+  /* ─────────────── WHATSAPP (secundario) ─────────────── */
+  .cta-wa{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    width:100%;
+    padding:16px 20px;
+    margin-top:14px;
+    border-radius:14px;
+    background:linear-gradient(135deg, var(--wa-green), var(--wa-green-dark));
+    color:#fff;
+    font-family:var(--sans);
+    font-weight:600;
+    font-size:.78rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    text-decoration:none;
+    box-shadow:0 10px 28px rgba(37,211,102,.4), inset 0 1px 0 rgba(255,255,255,.2);
+    transition:all var(--transition);
+    border:1px solid rgba(37,211,102,.6);
+  }
+  .cta-wa:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 36px rgba(37,211,102,.55), inset 0 1px 0 rgba(255,255,255,.25);
+    filter:brightness(1.06);
+  }
+  .cta-wa svg{width:20px;height:20px;flex-shrink:0}
+
+  /* ─────────────── UTILIDADES ─────────────── */
+  .actions{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:8px;
+    margin-top:14px;
+    padding-top:18px;
+    border-top:1px solid rgba(201,169,97,.15);
+  }
+  .btn-ghost{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:5px;
+    padding:11px 6px;
+    border-radius:11px;
+    background:rgba(201,169,97,.05);
+    border:1px solid rgba(201,169,97,.2);
+    color:var(--gold-400);
+    font-family:var(--sans);
+    font-weight:500;
+    font-size:.58rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    cursor:pointer;
+    transition:all var(--transition);
+    text-decoration:none;
+  }
+  .btn-ghost:hover{
+    background:rgba(201,169,97,.14);
+    border-color:var(--gold-500);
+    color:var(--gold-300);
+    transform:translateY(-1px);
+  }
+  .btn-ghost svg{width:16px;height:16px}
+
+  /* Footer quote */
+  .foot{
+    margin-top:18px;
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:.8rem;
+    color:rgba(245,239,224,.4);
+    letter-spacing:.03em;
+  }
+
+  /* Toast */
+  .toast{
+    position:fixed;
+    bottom:24px;left:50%;
+    transform:translate(-50%, 140%);
+    padding:12px 22px;
+    background:linear-gradient(135deg, var(--navy-800), var(--navy-950));
+    border:1px solid var(--gold-500);
+    border-radius:30px;
+    color:var(--cream-100);
+    font-size:.82rem;
+    letter-spacing:.03em;
+    box-shadow:0 10px 40px rgba(0,0,0,.6), 0 0 30px rgba(201,169,97,.3);
+    transition:transform .45s cubic-bezier(.25,.1,.25,1);
+    z-index:20;
+    white-space:nowrap;
+  }
+  .toast.show{transform:translate(-50%,0)}
+
+  @media(max-width:420px){
+    body{padding:16px 12px}
+    .card{padding:38px 20px 24px;border-radius:20px}
+    .card::before{inset:10px;border-radius:12px}
+    .name{font-size:1.32rem}
+    .logo-swap{max-width:150px;height:72px}
+    .follow-card{padding:16px 16px;gap:12px}
+    .fc-icon{width:42px;height:42px}
+    .fc-main{font-size:.94rem}
+    .fc-sub{font-size:.6rem}
+    .cta-wa{font-size:.72rem;padding:14px 16px}
+    .actions{gap:6px}
+    .btn-ghost{font-size:.54rem;padding:10px 4px}
+  }
+</style>
+</head>
+
+<body>
+
+<main class="card" role="region" aria-label="Tarjeta de presentación Halat Hernández">
+
+  <div class="nfc-badge" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 8.5a6 6 0 0 1 0 7M10 6a9.5 9.5 0 0 1 0 12M14 3.5a13 13 0 0 1 0 17"/>
+    </svg>
+  </div>
+
+  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Cambiar tema">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+    </svg>
+  </button>
+
+  <div class="logo-swap" aria-hidden="true">
+    <img class="logo-a" src="images/loco-choco-1.png"  alt="Halat Hernández">
+    <img class="logo-b" src="images/loco-dorado-1.png" alt="Halat Hernández">
+  </div>
+
+  <p class="eyebrow">Chocolatería de Autor · Bogotá</p>
+  <h1 class="name">Halat Hernández</h1>
+  <p class="role">Bombones de autora</p>
+  <p class="tagline">Pequeñas joyas de chocolate<br>hechas a mano. Hechas para ti.</p>
+
+  <!-- ════════ SIGUE + DESCUBRE ════════ -->
+  <div class="follow-section">
+    <p class="follow-label">Sígueme y descubre</p>
+
+    <!-- Instagram: protagonista #1 -->
+    <a class="follow-card follow-ig"
+       href="https://instagram.com/halat.hernandez"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Seguir a @halat.hernandez en Instagram">
+      <div class="fc-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <div class="fc-text">
+        <div class="fc-main">@halat.hernandez</div>
+        <div class="fc-sub">Instagram · Sígueme</div>
+      </div>
+      <div class="fc-arrow">→</div>
+    </a>
+
+    <!-- Web: protagonista #2 -->
+    <a class="follow-card follow-web"
+       href="https://halathernandez.com"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Visitar halathernandez.com">
+      <div class="fc-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+      </div>
+      <div class="fc-text">
+        <div class="fc-main">halathernandez.com</div>
+        <div class="fc-sub">Conoce la maison</div>
+      </div>
+      <div class="fc-arrow">→</div>
+    </a>
+  </div>
+
+  <!-- WhatsApp: CTA de contacto -->
+  <a class="cta-wa"
+     href="https://wa.me/573208209369?text=Hola%20Halat%2C%20acabo%20de%20tocar%20tu%20tarjeta%20NFC%20y%20quiero%20cotizar%20una%20caja%20personalizada."
+     target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Cotizar por WhatsApp
+  </a>
+
+  <!-- Utilidades -->
+  <div class="actions">
+    <button class="btn-ghost" id="btnVCard" type="button" aria-label="Guardar contacto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+      Guardar
+    </button>
+    <button class="btn-ghost" id="btnShare" type="button" aria-label="Compartir tarjeta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.7l6.8-4M8.6 13.3l6.8 4"/></svg>
+      Compartir
+    </button>
+    <a class="btn-ghost" href="tel:+573208209369" aria-label="Llamar a Halat Hernández">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.4 2.1L8 9.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/>
+      </svg>
+      Llamar
+    </a>
+  </div>
+
+  <p class="foot">Una pieza, un gesto, una pausa.</p>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  function applyTheme(t){
+    document.documentElement.setAttribute('data-theme', t);
+    try{ localStorage.setItem('halat-nfc-theme', t); }catch(e){}
+  }
+  function toggleTheme(){
+    const cur = document.documentElement.getAttribute('data-theme') || 'navy';
+    applyTheme(cur === 'navy' ? 'cacao' : 'navy');
+  }
+  (function initTheme(){
+    let t = 'navy';
+    try{ t = localStorage.getItem('halat-nfc-theme') || 'navy'; }catch(e){}
+    applyTheme(t);
+  })();
+
+  const VCARD = [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'N:Hernández;Halat;;;',
+    'FN:Halat Hernández',
+    'ORG:Halat Hernández — Chocolatería de Autor',
+    'TITLE:Chocolatería de Autor',
+    'TEL;TYPE=CELL,VOICE:+573208209369',
+    'URL:https://halathernandez.com',
+    'X-SOCIALPROFILE;TYPE=instagram:https://instagram.com/halat.hernandez',
+    'ADR;TYPE=WORK:;;Bogotá;Cundinamarca;;;Colombia',
+    'NOTE:Bombones de autora hechos a mano en Bogotá. Instagram: @halat.hernandez',
+    'END:VCARD'
+  ].join('\r\n');
+
+  document.getElementById('btnVCard').addEventListener('click', () => {
+    const blob = new Blob([VCARD], {type:'text/vcard;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'Halat_Hernandez.vcf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast('Contacto descargado · agrégalo a tu agenda');
+  });
+
+  document.getElementById('btnShare').addEventListener('click', async () => {
+    if(navigator.share){
+      try{
+        await navigator.share({
+          title:'Halat Hernández · Chocolatería de Autor',
+          text:'Descubre el universo Halat Hernández y sígueme en @halat.hernandez',
+          url: location.href
+        });
+        return;
+      }catch(e){}
+    }
+    try{
+      await navigator.clipboard.writeText(location.href);
+      showToast('Enlace copiado ✨');
+    }catch(e){
+      showToast('Copia el enlace desde la barra');
+    }
+  });
+
+  let toastTimer;
+  function showToast(msg){
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+  }
+</script>
+
+</body>
+</html>
